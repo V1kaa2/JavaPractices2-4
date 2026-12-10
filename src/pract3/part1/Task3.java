@@ -1,4 +1,4 @@
-package pract3;
+package pract3.part1;
 
 import javax.swing.*;
 import java.io.File;
